@@ -1,6 +1,6 @@
 ## Copyright Statement ##
 
-Copyright 2019 Manas Paranjape.
+Copyright ©2019 Manas Paranjape.
 
 ## Versioning ##
 
