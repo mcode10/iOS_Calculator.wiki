@@ -1,1 +1,0 @@
-Version 2.0 is on the way! Version 2.0 will change from Swift 4 to Swift 5.
